@@ -1,1 +1,1 @@
-print("Do your best :)")
+print("You have passed!")
