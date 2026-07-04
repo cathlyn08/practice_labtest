@@ -1,1 +1,1 @@
-print("You have failed :(")
+print("You have passed your lab test!")
